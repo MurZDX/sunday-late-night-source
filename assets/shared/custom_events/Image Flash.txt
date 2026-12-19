@@ -1,0 +1,21 @@
+=========================================
+IMAGE FLASH EVENT - EXPLANATION & USAGE
+=========================================
+
+--- Overview ---
+This event script is made for Psych Engine. It flashes an image on the screen, centers it automatically, places it on the highest layer (camOther, which is above the UI), and smoothly fades it out. It features an internal counter to prevent overlapping bugs if you trigger multiple flashes in a row.
+
+--- Installation ---
+1. Put the "Image Flash.lua" file inside your "mods/events/" folder.
+2. Put the image you want to flash inside your "mods/images/" folder.
+
+--- How to Use in Chart Editor ---
+Press 7 while in-game to open the Chart Editor, go to the "Events" tab, place the "Image Flash" event, and fill in the values as follows:
+
+* Value 1 (Image Name): 
+Type the exact name of the image file located in your "images" folder, WITHOUT the ".png" extension. 
+Example: If your file is called "screamer.png", just type "screamer".
+
+* Value 2 (Flash Duration): 
+Type the time, in seconds, it will take for the image to completely fade out and disappear. 
+Example: Type "0.5" for half a second, or "2" for two seconds. If you leave it blank, the game will default to 1 second.

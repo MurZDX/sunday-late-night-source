@@ -1,0 +1,63 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [-39, -37],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Idle",
+			"indices": []
+		},
+		{
+			"offsets": [-29, -37],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "Down"
+		},
+		{
+			"offsets": [-39, -37],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "Up"
+		},
+		{
+			"offsets": [-39, -37],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "Right"
+		},
+		{
+			"offsets": [-39, -37],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "Left"
+		},
+		{
+			"offsets": [-39, -37],
+			"indices": [],
+			"fps": 24,
+			"anim": "HaHa",
+			"loop": false,
+			"name": "HaHa"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Miguel_Disney_Rizonho",
+	"position": [-320, -10],
+	"healthicon": "very happy",
+	"flip_x": false,
+	"healthbar_colors": [161, 161, 161],
+	"camera_position": [130, 80],
+	"sing_duration": 6,
+	"scale": 1.2,
+	"_editor_isPlayer": false
+}

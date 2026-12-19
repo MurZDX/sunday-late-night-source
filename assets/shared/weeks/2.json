@@ -1,0 +1,36 @@
+{
+	"storyName": "FINAL FATE",
+	"difficulties": "NORMAL",
+	"hideFreeplay": false,
+	"weekBackground": "rua",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"hideStoryMode": true,
+	"songs": [
+		[
+			"empty grin",
+			"icon-empty-grin",
+			[
+				20,
+				20,
+				20
+			]
+		],
+		[
+			"its not christmas",
+			"angry",
+			[
+				60,
+				60,
+				60
+			]
+		]
+	],
+	"weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": "2"
+}

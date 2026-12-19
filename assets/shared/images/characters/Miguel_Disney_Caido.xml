@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Miguel_Disney Caido.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="Caindo00010000" x="1218" y="0" width="352" height="468" frameX="-22" frameY="-247" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Caindo00020000" x="1218" y="0" width="352" height="468" frameX="-22" frameY="-247" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Caindo00030000" x="864" y="0" width="354" height="468" frameX="-22" frameY="-247" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Caindo00040000" x="0" y="0" width="375" height="470" frameX="-18" frameY="-245" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Caindo00050000" x="431" y="470" width="435" height="377" frameX="-27" frameY="-339" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Caindo00060000" x="0" y="853" width="430" height="381" frameX="-27" frameY="-337" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Caindo00070000" x="430" y="853" width="429" height="381" frameX="-27" frameY="-336" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Caindo00080000" x="859" y="853" width="429" height="381" frameX="-27" frameY="-336" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Caindo00090000" x="1570" y="0" width="429" height="381" frameX="-27" frameY="-336" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Caindo00100000" x="0" y="470" width="431" height="383" frameX="-27" frameY="-334" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Caindo00110000" x="375" y="0" width="489" height="359" frameX="-27" frameY="-361" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Caindo00120000" x="621" y="1234" width="624" height="242" frameX="-27" frameY="-521" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Caindo00130000" x="0" y="1234" width="621" height="245" frameX="-27" frameY="-518" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Caindo00140000" x="1245" y="1234" width="618" height="240" frameX="-27" frameY="-523" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Caindo00150000" x="0" y="1479" width="617" height="240" frameX="-27" frameY="-523" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Mortim00010000" x="0" y="1479" width="617" height="240" frameX="-27" frameY="-523" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Mortim00020000" x="0" y="1479" width="617" height="240" frameX="-27" frameY="-523" frameWidth="768" frameHeight="768"/>
+</TextureAtlas>

@@ -1,0 +1,69 @@
+{
+	"camera_boyfriend": [
+		-150,
+		-200
+	],
+	"_editorMeta": {
+		"boyfriend": "scared bf",
+		"gf": "gf",
+		"dad": "randy"
+	},
+	"isPixelStage": false,
+	"boyfriend": [
+		749,
+		-200
+	],
+	"girlfriend": [
+		0,
+		0
+	],
+	"objects": [
+		{
+			"x": -2271,
+			"y": -965,
+			"scale": [
+				0.7,
+				0.85
+			],
+			"image": "rua Randy",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "bg",
+			"antialiasing": false,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"type": "gf"
+		},
+		{
+			"type": "dad"
+		},
+		{
+			"type": "boyfriend"
+		}
+	],
+	"camera_girlfriend": [
+		0,
+		-290
+	],
+	"defaultZoom": 0.37,
+	"camera_speed": 1,
+	"directory": "",
+	"opponent": [
+		-108,
+		-224
+	],
+	"camera_opponent": [
+		160,
+		-200
+	],
+	"hide_girlfriend": true
+}

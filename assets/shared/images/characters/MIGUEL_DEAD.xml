@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="MIGUEL_DEAD.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="MIGUEL Dead Confirm00010000" x="0" y="566" width="596" height="566" frameX="-25" frameY="-128" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00020000" x="596" y="566" width="596" height="566" frameX="-25" frameY="-128" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00030000" x="596" y="0" width="596" height="566" frameX="-25" frameY="-128" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00040000" x="0" y="0" width="596" height="566" frameX="-25" frameY="-128" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00050000" x="1192" y="0" width="596" height="565" frameX="-25" frameY="-129" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00060000" x="1192" y="565" width="596" height="564" frameX="-25" frameY="-130" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00070000" x="0" y="1132" width="596" height="560" frameX="-25" frameY="-134" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00080000" x="3576" y="1635" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00090000" x="4768" y="3270" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00100000" x="5364" y="545" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00110000" x="3576" y="4421" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00120000" x="4172" y="1635" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00130000" x="3576" y="2180" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00140000" x="4768" y="3815" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00150000" x="4172" y="545" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00160000" x="2980" y="545" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00170000" x="2384" y="2239" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00180000" x="2980" y="2786" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00190000" x="4172" y="0" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00200000" x="3576" y="545" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00210000" x="4768" y="1635" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00220000" x="4768" y="2725" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00230000" x="0" y="4421" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00240000" x="4172" y="3876" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00250000" x="1788" y="2239" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00260000" x="2980" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00270000" x="1788" y="2786" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00280000" x="2980" y="3331" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00290000" x="1788" y="4421" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00300000" x="3576" y="2725" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00310000" x="5364" y="2180" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00320000" x="3576" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00330000" x="3576" y="0" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00340000" x="2384" y="3876" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00350000" x="4172" y="4421" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00360000" x="0" y="3876" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00370000" x="4768" y="545" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00380000" x="596" y="4421" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00390000" x="2384" y="4421" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00400000" x="1192" y="3331" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00410000" x="4172" y="2725" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00420000" x="4172" y="2180" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00430000" x="2384" y="2786" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00440000" x="596" y="3876" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00450000" x="3576" y="3331" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00460000" x="1192" y="4421" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00470000" x="1788" y="3331" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00480000" x="2384" y="3331" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00490000" x="4172" y="3270" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00500000" x="4768" y="4421" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00510000" x="0" y="3331" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00520000" x="1192" y="2786" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00530000" x="5364" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00540000" x="0" y="2786" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Confirm00550000" x="5364" y="3269" width="365" height="497" frameX="-178" frameY="-225" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00010000" x="1192" y="1132" width="596" height="549" frameX="-25" frameY="-145" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00020000" x="1192" y="1132" width="596" height="549" frameX="-25" frameY="-145" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00030000" x="2980" y="0" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00040000" x="2980" y="0" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00050000" x="2980" y="0" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00060000" x="2980" y="0" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00070000" x="2980" y="0" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00080000" x="2980" y="0" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00090000" x="2980" y="0" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00100000" x="2980" y="0" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00110000" x="2980" y="0" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00120000" x="2980" y="0" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00130000" x="2980" y="0" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00140000" x="2980" y="0" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00150000" x="2980" y="0" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00160000" x="5364" y="1635" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00170000" x="5364" y="1635" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00180000" x="5364" y="1635" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00190000" x="5364" y="1635" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00200000" x="5364" y="1635" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00210000" x="5364" y="1635" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00220000" x="5364" y="1635" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00230000" x="5364" y="1635" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00240000" x="5364" y="1635" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00250000" x="5364" y="1635" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00260000" x="5364" y="1635" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00270000" x="5364" y="1635" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00280000" x="5364" y="1635" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00290000" x="2384" y="1094" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00300000" x="2384" y="1094" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00310000" x="2384" y="1094" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00320000" x="2384" y="1094" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00330000" x="2384" y="1094" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00340000" x="2384" y="1094" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00350000" x="2384" y="1094" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00360000" x="2384" y="1094" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00370000" x="2384" y="1094" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00380000" x="2384" y="1094" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00390000" x="2384" y="1094" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00400000" x="2384" y="1094" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00410000" x="4768" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00420000" x="4768" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00430000" x="4768" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00440000" x="4768" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00450000" x="4768" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00460000" x="4768" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00470000" x="4768" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00480000" x="4768" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00490000" x="4768" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00500000" x="4768" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00510000" x="4768" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00520000" x="4768" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00530000" x="4768" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00540000" x="4172" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00550000" x="4172" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00560000" x="4172" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00570000" x="4172" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00580000" x="4172" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00590000" x="4172" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00600000" x="4172" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00610000" x="4172" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00620000" x="4172" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00630000" x="4172" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00640000" x="4172" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00650000" x="4172" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00660000" x="4172" y="1090" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL Dead Loop00670000" x="1192" y="2239" width="596" height="546" frameX="-25" frameY="-148" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00010000" x="0" y="4966" width="635" height="287" frameX="-27" frameY="-453" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="MIGUEL dies00020000" x="0" y="4966" width="635" height="287" frameX="-27" frameY="-453" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="MIGUEL dies00030000" x="0" y="4966" width="635" height="287" frameX="-27" frameY="-453" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="MIGUEL dies00040000" x="0" y="4966" width="635" height="287" frameX="-27" frameY="-453" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="MIGUEL dies00050000" x="0" y="4966" width="635" height="287" frameX="-27" frameY="-453" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="MIGUEL dies00060000" x="0" y="4966" width="635" height="287" frameX="-27" frameY="-453" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="MIGUEL dies00070000" x="0" y="4966" width="635" height="287" frameX="-27" frameY="-453" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="MIGUEL dies00080000" x="0" y="4966" width="635" height="287" frameX="-27" frameY="-453" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="MIGUEL dies00090000" x="0" y="4966" width="635" height="287" frameX="-27" frameY="-453" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="MIGUEL dies00100000" x="0" y="4966" width="635" height="287" frameX="-27" frameY="-453" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="MIGUEL dies00110000" x="0" y="4966" width="635" height="287" frameX="-27" frameY="-453" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="MIGUEL dies00120000" x="0" y="4966" width="635" height="287" frameX="-27" frameY="-453" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="MIGUEL dies00130000" x="0" y="4966" width="635" height="287" frameX="-27" frameY="-453" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="MIGUEL dies00140000" x="0" y="4966" width="635" height="287" frameX="-27" frameY="-453" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="MIGUEL dies00150000" x="0" y="4966" width="635" height="287" frameX="-27" frameY="-453" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="MIGUEL dies00160000" x="0" y="4966" width="635" height="287" frameX="-27" frameY="-453" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="MIGUEL dies00170000" x="5364" y="3766" width="596" height="270" frameX="-25" frameY="-424" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00180000" x="5364" y="2725" width="596" height="544" frameX="-25" frameY="-150" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00190000" x="596" y="2786" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00200000" x="2980" y="3876" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00210000" x="1192" y="3876" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00220000" x="2980" y="4421" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00230000" x="596" y="3331" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00240000" x="2980" y="2180" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00250000" x="4768" y="2180" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00260000" x="5364" y="0" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00270000" x="3576" y="3876" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00280000" x="1788" y="3876" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00290000" x="2980" y="1635" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00300000" x="4768" y="0" width="596" height="545" frameX="-25" frameY="-149" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00310000" x="1788" y="547" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00320000" x="596" y="2239" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00330000" x="2384" y="547" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00340000" x="2384" y="1641" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00350000" x="1788" y="1692" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00360000" x="1788" y="1094" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00370000" x="0" y="1692" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00380000" x="1788" y="0" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00390000" x="0" y="2239" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00400000" x="596" y="1692" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00410000" x="1192" y="1692" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00420000" x="2384" y="0" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00430000" x="2384" y="0" width="596" height="547" frameX="-25" frameY="-147" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00440000" x="596" y="1132" width="596" height="549" frameX="-25" frameY="-145" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00450000" x="596" y="1132" width="596" height="549" frameX="-25" frameY="-145" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00460000" x="596" y="1132" width="596" height="549" frameX="-25" frameY="-145" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00470000" x="596" y="1132" width="596" height="549" frameX="-25" frameY="-145" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00480000" x="596" y="1132" width="596" height="549" frameX="-25" frameY="-145" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00490000" x="596" y="1132" width="596" height="549" frameX="-25" frameY="-145" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00500000" x="596" y="1132" width="596" height="549" frameX="-25" frameY="-145" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00510000" x="596" y="1132" width="596" height="549" frameX="-25" frameY="-145" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00520000" x="596" y="1132" width="596" height="549" frameX="-25" frameY="-145" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00530000" x="596" y="1132" width="596" height="549" frameX="-25" frameY="-145" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00540000" x="596" y="1132" width="596" height="549" frameX="-25" frameY="-145" frameWidth="720" frameHeight="720"/>
+	<SubTexture name="MIGUEL dies00550000" x="596" y="1132" width="596" height="549" frameX="-25" frameY="-145" frameWidth="720" frameHeight="720"/>
+</TextureAtlas>

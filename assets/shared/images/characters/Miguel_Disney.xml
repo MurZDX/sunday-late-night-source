@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Miguel_Disney.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="Idle0000" x="1078" y="979" width="352" height="483" frameX="-211" frameY="-225" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Idle0001" x="350" y="1472" width="351" height="482" frameX="-211" frameY="-226" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Idle0002" x="2298" y="0" width="348" height="485" frameX="-211" frameY="-223" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Idle0003" x="728" y="979" width="350" height="486" frameX="-211" frameY="-222" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Idle0004" x="0" y="1472" width="350" height="485" frameX="-211" frameY="-223" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="up0000" x="885" y="0" width="349" height="528" frameX="-198" frameY="-182" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="up0001" x="1607" y="0" width="346" height="516" frameX="-204" frameY="-193" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="right0000" x="462" y="0" width="423" height="487" frameX="-221" frameY="-221" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="right0001" x="462" y="487" width="407" height="492" frameX="-216" frameY="-216" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="left0000" x="1234" y="485" width="373" height="482" frameX="-176" frameY="-228" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="left0001" x="0" y="979" width="364" height="493" frameX="-196" frameY="-217" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="down0000" x="701" y="1472" width="362" height="462" frameX="-211" frameY="-256" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="down0001" x="2646" y="0" width="354" height="469" frameX="-211" frameY="-248" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="alt-up0000" x="1607" y="516" width="342" height="515" frameX="-205" frameY="-195" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="alt-up0001" x="1953" y="0" width="345" height="501" frameX="-205" frameY="-208" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="alt-right0000" x="0" y="0" width="462" height="487" frameX="-221" frameY="-221" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="alt-right0001" x="0" y="487" width="445" height="492" frameX="-216" frameY="-216" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="alt-left0000" x="1234" y="0" width="373" height="485" frameX="-176" frameY="-225" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="alt-left0001" x="364" y="979" width="364" height="493" frameX="-196" frameY="-217" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="alt-down0000" x="1063" y="1472" width="361" height="457" frameX="-211" frameY="-261" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="alt-down0001" x="0" y="1957" width="357" height="467" frameX="-211" frameY="-250" frameWidth="768" frameHeight="768"/>
+</TextureAtlas>

@@ -1,0 +1,31 @@
+{
+	"animations": [
+		{
+			"offsets": [0, 0],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": true,
+			"name": "Mortim"
+		},
+		{
+			"offsets": [0, 0],
+			"indices": [],
+			"fps": 8,
+			"anim": "Caindo",
+			"loop": false,
+			"name": "Caindo"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Miguel_Disney_Caido",
+	"position": [-53, 30],
+	"healthicon": "very happy",
+	"flip_x": false,
+	"healthbar_colors": [161, 161, 161],
+	"camera_position": [0, 200],
+	"sing_duration": 6,
+	"scale": 1.2,
+	"_editor_isPlayer": false
+}

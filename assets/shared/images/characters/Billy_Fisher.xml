@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Billy_Fisher.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="Idle0000" x="1069" y="0" width="343" height="401" frameX="-198" frameY="-306" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Idle0001" x="344" y="789" width="344" height="399" frameX="-196" frameY="-308" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Idle0002" x="0" y="789" width="344" height="399" frameX="-198" frameY="-307" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Idle0003" x="725" y="0" width="344" height="400" frameX="-199" frameY="-306" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Idle0004" x="381" y="0" width="344" height="400" frameX="-199" frameY="-306" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Left0000" x="0" y="0" width="381" height="391" frameX="-119" frameY="-327" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Left0001" x="0" y="391" width="358" height="398" frameX="-141" frameY="-320" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Up0000" x="1412" y="402" width="290" height="445" frameX="-257" frameY="-263" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Up0001" x="1739" y="0" width="283" height="433" frameX="-260" frameY="-274" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Down0000" x="1069" y="401" width="329" height="371" frameX="-210" frameY="-340" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Down0001" x="725" y="400" width="315" height="373" frameX="-219" frameY="-337" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Right0000" x="1412" y="0" width="327" height="402" frameX="-253" frameY="-308" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Right0001" x="0" y="1188" width="321" height="402" frameX="-249" frameY="-308" frameWidth="768" frameHeight="768"/>
+</TextureAtlas>

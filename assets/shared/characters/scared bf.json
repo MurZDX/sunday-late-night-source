@@ -1,0 +1,63 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [649, -9],
+			"anim": "singDOWN",
+			"fps": 15,
+			"name": "Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [673, -8],
+			"anim": "singRIGHT",
+			"fps": 15,
+			"name": "Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [645, -7],
+			"anim": "singUP",
+			"fps": 15,
+			"name": "Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [630, -4],
+			"anim": "singLEFT",
+			"fps": 15,
+			"name": "Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [642, -5],
+			"anim": "idle",
+			"fps": 7,
+			"name": "Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [672, -5],
+			"anim": "ow",
+			"fps": 12,
+			"name": "scared",
+			"indices": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Billy_Fisher_assutado",
+	"position": [480, -10],
+	"healthicon": "icon-bf",
+	"flip_x": true,
+	"healthbar_colors": [161, 161, 161],
+	"camera_position": [710, 110],
+	"sing_duration": 6,
+	"scale": 1.2,
+	"_editor_isPlayer": true
+}

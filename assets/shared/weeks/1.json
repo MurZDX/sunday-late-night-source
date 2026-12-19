@@ -1,0 +1,45 @@
+{
+	"storyName": "FINAL FATE",
+	"difficulties": "NORMAL",
+	"hideFreeplay": false,
+	"weekBackground": "rua",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"grief's addiction",
+			"icon-miguel",
+			[
+				40,
+				40,
+				40
+			]
+		],
+		[
+			"crestfallen-dawn",
+			"icon-happy",
+			[
+				20,
+				20,
+				20
+			]
+		],
+		[
+			"burdened-soul",
+			"icon-very happy",
+			[
+				10,
+				10,
+				10
+			]
+		]
+	],
+	"weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+	"weekName": "1",
+	"hiddenUntilUnlocked": false
+}

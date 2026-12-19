@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Heroic Packer v0.1.7 https://heroicpacker.heroeyad.dev/
+-->
+<TextureAtlas imagePath="mouseMemeDeath.png" width="1460" height="3332" spritePadding="3" borderPadding="1">
+	<SubTexture name="confirm0001" x="1" y="2132" width="484" height="331" frameX="-92" frameY="-228" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="confirm0002" x="975" y="465" width="484" height="435" frameX="-92" frameY="-124" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="confirm0003" x="488" y="510" width="484" height="429" frameX="-92" frameY="-130" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="confirm0004" x="1" y="554" width="484" height="428" frameX="-92" frameY="-131" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="first0001" x="1" y="2768" width="484" height="280" frameX="-92" frameY="-279" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="first0002" x="975" y="2767" width="484" height="283" frameX="-92" frameY="-276" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="first0003" x="488" y="2475" width="484" height="290" frameX="-92" frameY="-269" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="first0004" x="1" y="2466" width="484" height="299" frameX="-92" frameY="-260" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="first0005" x="975" y="2460" width="484" height="304" frameX="-92" frameY="-255" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="first0006" x="488" y="2768" width="484" height="278" frameX="-92" frameY="-281" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="first0007" x="488" y="3049" width="484" height="278" frameX="-92" frameY="-281" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0001" x="488" y="1738" width="484" height="367" frameX="-92" frameY="-192" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0002" x="488" y="1738" width="484" height="367" frameX="-92" frameY="-192" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0003" x="488" y="1738" width="484" height="367" frameX="-92" frameY="-192" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0004" x="1" y="1762" width="484" height="367" frameX="-92" frameY="-192" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0005" x="975" y="2091" width="484" height="366" frameX="-92" frameY="-193" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0006" x="488" y="2108" width="484" height="364" frameX="-92" frameY="-195" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0007" x="975" y="1719" width="484" height="369" frameX="-92" frameY="-190" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0008" x="1" y="1386" width="484" height="373" frameX="-92" frameY="-186" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0009" x="975" y="1330" width="484" height="386" frameX="-92" frameY="-173" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0010" x="488" y="1350" width="484" height="385" frameX="-92" frameY="-174" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0011" x="1" y="985" width="484" height="398" frameX="-92" frameY="-161" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0012" x="488" y="942" width="484" height="405" frameX="-92" frameY="-154" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0013" x="975" y="903" width="484" height="424" frameX="-92" frameY="-135" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0014" x="975" y="1" width="484" height="461" frameX="-92" frameY="-98" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0015" x="488" y="1" width="484" height="506" frameX="-92" frameY="-53" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0016" x="1" y="1" width="484" height="550" frameX="-92" frameY="-9" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0017" x="1" y="3051" width="484" height="278" frameX="-92" frameY="-281" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="retryAnim0018" x="975" y="3053" width="484" height="278" frameX="-92" frameY="-281" frameWidth="640" frameHeight="640"/>
+</TextureAtlas>

@@ -1,0 +1,69 @@
+{
+	"camera_boyfriend": [
+		-50,
+		-100
+	],
+	"_editorMeta": {
+		"boyfriend": "bf",
+		"dad": "miguel",
+		"gf": "gf"
+	},
+	"girlfriend": [
+		0,
+		0
+	],
+	"isPixelStage": false,
+	"boyfriend": [
+		319,
+		-114
+	],
+	"objects": [
+		{
+			"x": -1724,
+			"y": -341,
+			"scale": [
+				1.05,
+				1.1
+			],
+			"image": "ruameiomal",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "bg",
+			"antialiasing": false,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"type": "gf"
+		},
+		{
+			"type": "dad"
+		},
+		{
+			"type": "boyfriend"
+		}
+	],
+	"camera_girlfriend": [
+		0,
+		-290
+	],
+	"defaultZoom": 0.7,
+	"opponent": [
+		-312,
+		-155
+	],
+	"directory": "",
+	"camera_speed": 2,
+	"hide_girlfriend": true,
+	"camera_opponent": [
+		-90,
+		-50
+	]
+}

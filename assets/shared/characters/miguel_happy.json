@@ -1,0 +1,119 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [-29, -37],
+			"anim": "singDOWN-alt",
+			"fps": 15,
+			"name": "alt-down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-39, -37],
+			"anim": "singRIGHT-alt",
+			"fps": 15,
+			"name": "alt-right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-39, -37],
+			"anim": "singUP-alt",
+			"fps": 15,
+			"name": "alt-up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-39, -37],
+			"anim": "singLEFT-alt",
+			"fps": 15,
+			"name": "alt-left",
+			"indices": []
+		},
+		{
+			"offsets": [-39, -37],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": true,
+			"name": "Idle"
+		},
+		{
+			"offsets": [-29, -37],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "Down_1"
+		},
+		{
+			"offsets": [-29, -37],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN-loop",
+			"loop": true,
+			"name": "Down_2"
+		},
+		{
+			"offsets": [-39, -37],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "Up_1"
+		},
+		{
+			"offsets": [-39, -37],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP-loop",
+			"loop": true,
+			"name": "Up_2"
+		},
+		{
+			"offsets": [-39, -37],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "Right_1"
+		},
+		{
+			"offsets": [-39, -37],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT-loop",
+			"loop": true,
+			"name": "Right_2"
+		},
+		{
+			"offsets": [-39, -36],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "Left_1"
+		},
+		{
+			"offsets": [-39, -37],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT-loop",
+			"loop": true,
+			"name": "Left_2"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Miguel_Disney_Feliz",
+	"position": [-320, -10],
+	"healthicon": "happy",
+	"flip_x": false,
+	"healthbar_colors": [161, 161, 161],
+	"camera_position": [130, 80],
+	"sing_duration": 6,
+	"scale": 1.2,
+	"_editor_isPlayer": false
+}

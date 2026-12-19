@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Miguel_Disney_Bravinho.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="Idle0000" x="1927" y="478" width="327" height="479" frameX="-202" frameY="-229" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Idle0001" x="841" y="971" width="366" height="476" frameX="-204" frameY="-232" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Idle0002" x="1927" y="0" width="364" height="478" frameX="-206" frameY="-230" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Idle0003" x="449" y="971" width="392" height="480" frameX="-204" frameY="-228" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Idle0004" x="1536" y="529" width="379" height="481" frameX="-204" frameY="-227" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Left0000" x="555" y="0" width="557" height="483" frameX="2" frameY="-225" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Left0001" x="0" y="0" width="555" height="490" frameX="-25" frameY="-218" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Down0000" x="518" y="490" width="409" height="471" frameX="-181" frameY="-247" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Down0001" x="1112" y="516" width="424" height="453" frameX="-179" frameY="-264" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Up0000" x="1536" y="0" width="391" height="529" frameX="-227" frameY="-181" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Up0001" x="1112" y="0" width="424" height="516" frameX="-218" frameY="-193" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Right0000" x="0" y="490" width="518" height="481" frameX="-140" frameY="-233" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Right0001" x="0" y="971" width="449" height="485" frameX="-199" frameY="-229" frameWidth="768" frameHeight="768"/>
+</TextureAtlas>

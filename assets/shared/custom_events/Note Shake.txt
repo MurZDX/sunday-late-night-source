@@ -1,0 +1,5 @@
+Event: Note Shake
+Description: Makes the strumline notes shake continuously on the screen.
+
+Value 1: Type "start" to begin the shaking effect, or type "stop" to end it and return the notes to their original positions.
+Value 2: Type a number for the shake intensity (e.g., 5, 10, 15). The higher the number, the harder the notes will shake.

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Miguel_Disney Morreno.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="down00010000" x="744" y="985" width="412" height="407" frameX="-211" frameY="-311" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="down00020000" x="826" y="499" width="417" height="414" frameX="-211" frameY="-303" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="down00030000" x="1390" y="1489" width="358" height="415" frameX="-211" frameY="-302" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="down00040000" x="1390" y="1489" width="358" height="415" frameX="-211" frameY="-302" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="idle00010000" x="1262" y="505" width="354" height="468" frameX="-211" frameY="-247" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="idle00020000" x="1037" y="1489" width="353" height="466" frameX="-211" frameY="-249" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="idle00030000" x="2296" y="0" width="351" height="467" frameX="-211" frameY="-248" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="idle00040000" x="333" y="1489" width="352" height="468" frameX="-211" frameY="-247" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="idle00050000" x="685" y="1489" width="352" height="468" frameX="-211" frameY="-247" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="left00010000" x="0" y="0" width="422" height="499" frameX="-166" frameY="-218" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="left00020000" x="1262" y="0" width="372" height="505" frameX="-176" frameY="-212" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="left00030000" x="372" y="985" width="372" height="504" frameX="-176" frameY="-213" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="left00040000" x="0" y="985" width="372" height="504" frameX="-176" frameY="-213" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="right00010000" x="422" y="0" width="426" height="487" frameX="-216" frameY="-228" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="right00020000" x="848" y="0" width="414" height="486" frameX="-216" frameY="-229" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="right00030000" x="413" y="499" width="413" height="486" frameX="-216" frameY="-229" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="right00040000" x="0" y="499" width="413" height="486" frameX="-216" frameY="-229" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="up00010000" x="1634" y="0" width="328" height="547" frameX="-216" frameY="-168" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="up00020000" x="0" y="1489" width="333" height="538" frameX="-216" frameY="-177" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="up00030000" x="1962" y="0" width="334" height="537" frameX="-216" frameY="-178" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="up00040000" x="1962" y="537" width="334" height="537" frameX="-216" frameY="-178" frameWidth="768" frameHeight="768"/>
+</TextureAtlas>

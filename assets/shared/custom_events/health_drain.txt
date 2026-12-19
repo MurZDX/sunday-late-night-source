@@ -1,0 +1,4 @@
+Value : 1 to drain Value set (max "2") 
+　　　　　　　0 or null to stop Drain
+Value : 2 to drain minhealth (min "0.01")
+"2"=100%,"0.5"=25%
