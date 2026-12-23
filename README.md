@@ -2,15 +2,20 @@
 
 Engine originally used on [Mind Games Mod](https://gamebanana.com/mods/301107), intended to be a fix for the vanilla version's many issues while keeping the casual play aspect of it. Also aiming to be an easier alternative to newbie coders.
 
-# Mod Sunday Last Night (source)
+# Sunday Last Night (source)
+**Feito na psych engine 1.0.4**
 
-**feito na psych engine 1.0.4**
-[link para download da build (mediafire)](https://www.mediafire.com/file/3bmxgd5k2kq2e6k/SLN+BUILD+ZDX+HOTFIX.rar/file) 
+# Download Builds 
 
-> obrigado ryan pelo o aviso de alguns bugs que tinha build!
-> golbe, a build ja ta otimizada para uns 360mb (toma cuidado na proxima vez que for tirar os assets do jogoKKKKKKKK)
+[![GameBanana](https://img.shields.io/badge/GameBanana-Download-FC9C27?style=for-the-badge&logo=gamebanana&logoColor=white)](https://gamebanana.com/mods/760228)
 
-Creditos:
+[![GameJolt](https://img.shields.io/badge/GameJolt-Download-CCFF00?style=for-the-badge&logo=gamejolt&logoColor=black)](https://gamejolt.com/games/SLNSNSTMBTAKE/1132994)
+
+[![Android Build](https://img.shields.io/badge/Android%20Build-Credits%3A%20StarNova%20%26%20Ryan-555555?style=for-the-badge&logo=android&logoColor=white&labelColor=3DDC84)](https://drive.google.com/file/d/19g1ClRO-UYChHKap_dASKKM_K82r4YXm/view?usp=sharing)
+
+
+
+# 🇧🇷 Creditos | 🇺🇸 Credits:
 
 - GolbeTMB (Owner, Mickey's VA, composer and sound designer)
 - HenriqueAnima (Co-Owner, artist and animator)
@@ -26,5 +31,12 @@ Creditos:
 - Kyo (Beta Tester)
 - Caster Artor (Beta Tester)
 
-Special Thanks:
-Ruisna
+### Android Porting:
+- StarNova 
+- Ryan
+
+### Special Thanks:
+- Ruisna
+- TheShipySea
+
+![Brazil](https://img.shields.io/badge/Made%20in-Brazil-009739?style=for-the-badge&logoColor=white)
